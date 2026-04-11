@@ -36,8 +36,8 @@ global.fetchJson = async (url, options = {}) => {
 };
 
 const settings = {
-  name: "X-Mods Api",
-  description: "X-Mods Api is a simple and lightweight REST API built with Next.js, designed to provide easy access to various web functionalities.",
+  name: "Yun Xiao Api",
+  description: "Yun Xiao Api is a simple and lightweight REST API built with Next.js, designed to provide easy access to various web functionalities.",
   apiSettings: { creator: "Yun-Xiao" },
   linkWhatsapp: "https://t.me/q_sra",
   linkChannel: "https://whatsapp.com/channel/0029VbCC0Kn8F2pEc8CZCE3T", 
